@@ -1,105 +1,156 @@
 # 💊 Pharmacy Management System
 
-## 🚀 Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Course-Database%20Systems-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Language-C%23-239120?style=for-the-badge&logo=csharp" />
+  <img src="https://img.shields.io/badge/Framework-.NET%20Framework-512BD4?style=for-the-badge&logo=dotnet" />
+  <img src="https://img.shields.io/badge/Database-SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver" />
+</p>
 
-The Pharmacy Management System is a desktop-based application built using **C# (.NET Framework)** and **SQL** to streamline pharmacy operations. It provides efficient management of inventory, sales, purchases, and user access with a secure and structured workflow.
+## 📖 Overview
 
-This project was developed as part of a Database Systems course.
+**Pharmacy Management System** is a desktop-based application developed using **C# (.NET Framework)** and **SQL Server** as part of the **Database Systems** course.
 
----
-
-## 🛠️ Tech Stack
-
-* **Frontend:** C# (Windows Forms)
-* **Backend:** .NET Framework
-* **Database:** SQL Server
-* **IDE:** Visual Studio
+The application is designed to automate pharmacy operations by providing an organized and secure platform for managing medicines, inventory, manufacturers, sales, purchases, and administrative users. It replaces traditional manual record-keeping with an efficient database-driven solution, improving accuracy and operational efficiency.
 
 ---
 
 ## ✨ Features
 
-### 🔐 Authentication & Authorization
+### 🔐 Authentication & User Management
 
 * Secure login system
 * Role-based access control
-* Main Admin approval system for new admin accounts
+* Main administrator approval for new admin accounts
 
-### 📦 Inventory Management
+### 💊 Inventory Management
 
-* Add, update, delete products
-* Track stock levels, pricing, and categories
-* Organized storage using rack/row indexing
+* Add, update, and delete medicines
+* Manage stock quantities
+* Organize medicines using rack and row indexing
+* Track pricing and categories
 
 ### 🏭 Manufacturer Management
 
-* Manage manufacturer details
-* Full CRUD operations
+* Add manufacturer records
+* Update manufacturer details
+* Delete manufacturers
+* Search manufacturer information
 
-### 🛒 Purchase & Sales Module
+### 🛒 Sales & Purchase Management
 
-* Record product purchases
-* Handle product sales
-* Maintain transaction logs
+* Record medicine purchases
+* Process customer sales
+* Maintain complete transaction history
+* Automatically update inventory after transactions
 
-### 📊 Reporting & Insights
+### 📊 Reports & Analytics
 
 * Sales reports
 * Expense tracking
-* Inventory insights for decision-making
+* Inventory reports
+* Business insights for decision making
 
 ---
 
-## 🖥️ Screenshots
+## 🛠️ Technologies Used
 
-*(Add screenshots of your UI here — dashboard, login, inventory, etc.)*
+* **Language:** C#
+* **Framework:** .NET Framework (Windows Forms)
+* **Database:** Microsoft SQL Server
+* **IDE:** Visual Studio
 
 ---
 
-## ▶️ Getting Started
+## 📂 Core Modules
 
-### Prerequisites
+* User Authentication
+* Dashboard
+* Medicine Management
+* Inventory Management
+* Manufacturer Management
+* Purchase Management
+* Sales Management
+* Reports & Analytics
+
+---
+
+## 🚀 Getting Started
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/saboor-dev17/Pharmacy-Management-System.git
+```
+
+### Requirements
 
 * Visual Studio
-* SQL Server
-* .NET Framework installed
+* .NET Framework
+* Microsoft SQL Server
 
-### Setup Instructions
+### Installation
 
-1. Clone the repository:
-
-```bash id="r2s9w1"
-git clone https://github.com/harman-dev1/dataBase_final_project.git
-```
-
-2. Open the project in Visual Studio
-
-3. Configure the database:
-
-   * Import the provided `.sql` file (if available)
-   * Update the connection string in the project
-
-4. Run the application:
-
-```bash id="y9l2as"
-Press F5 in Visual Studio
-```
+1. Clone this repository.
+2. Open the solution in Visual Studio.
+3. Restore any required NuGet packages.
+4. Import the provided SQL database.
+5. Update the SQL Server connection string according to your local configuration.
+6. Build and run the project.
 
 ---
 
 ## 📁 Project Structure
 
-* `/UI` → Windows Forms (Frontend)
-* `/Database` → SQL scripts and schema
-* `/Modules` → Core functionality (Inventory, Sales, Users, etc.)
+```
+Pharmacy-Management-System/
+├── UI/
+├── Database/
+├── Modules/
+├── Reports/
+├── Resources/
+└── README.md
+```
 
 ---
 
-## ⚠️ Notes
+## 🎯 Learning Outcomes
 
-* Ensure SQL Server is running before launching the app
-* Update connection strings based on your local setup
-* This project is intended for educational purposes
+This project demonstrates practical implementation of:
+
+* Relational Database Design
+* SQL Server Integration
+* CRUD Operations
+* Role-Based Access Control
+* Windows Forms Development
+* Inventory Management Systems
+* Desktop Application Development
+* Database-Driven Software Design
 
 ---
 
+## 🔮 Future Improvements
+
+* Barcode Scanner Integration
+* Medicine Expiry Notifications
+* Customer Management Module
+* Sales Analytics Dashboard
+* Email Notifications
+* Cloud Database Support
+* Multi-Branch Pharmacy Management
+
+---
+
+## 🎓 Academic Project
+
+This project was developed as part of the **Database Systems** course during the **4th Semester** of the **BS Computer Science** program. It demonstrates the practical implementation of database concepts through the development of a complete pharmacy management solution.
+
+---
+
+## 📄 License
+
+This project is intended for educational purposes.
+
+## 📄 Author
+Abdul Saboor
